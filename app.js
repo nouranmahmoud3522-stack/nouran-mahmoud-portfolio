@@ -146,13 +146,6 @@ const PROJECTS = [
     ar: { title: 'برومو رواية متلازمة قط — إيمان الثميري', cat: 'إعلان كتاب', client: 'الكاتبة إيمان الثميري', desc: 'إعلان رأسي سينمائي بأجواء مكتبة دافئة وإضاءة عميقة — أعلى فيديو مشاهدة على قناة يوتيوب.' }
   },
   {
-    thumb: 'noha_dawoud.jpg', dur: 'Promo', format: '16:9', cats: ['motion'],
-    url: 'https://drive.google.com/file/d/12dwtxSLUWwFAM20SEZP5-nKw9WeoHiBz/view?usp=drive_link',
-    tools: ['After Effects', 'Photoshop', 'Premiere Pro'],
-    en: { title: 'Novel Promo — Noha Dawoud', cat: 'Book Promo', client: 'Author Noha Dawoud', desc: 'Atmospheric candlelit tabletop book promo blending warm bokeh, dried florals, and suspenseful pacing to match the tone of the mystery novel.' },
-    ar: { title: 'برومو رواية نهى داوود', cat: 'إعلان كتاب', client: 'الكاتبة نهى داوود', desc: 'إعلان غامض ودافئ بإضاءة الشموع يعكس روح الرواية ويشد القارئ من أول لقطة.' }
-  },
-  {
     thumb: 'ai_3d_family.jpg', dur: '1:06', format: '9:16', cats: ['ai', 'editing'],
     url: 'https://www.youtube.com/shorts/ieieyubMB_E',
     tools: ['Google Flow (Veo)', 'Higgsfield AI', 'Gemini', 'Claude', 'CapCut'],

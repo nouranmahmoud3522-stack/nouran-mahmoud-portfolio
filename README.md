@@ -5,7 +5,7 @@ Personal portfolio website showcasing **2D Motion Graphics**, **B2B Saudi & Gulf
 ## Features
 - Cinema-editorial **Dark / Light** theme toggle
 - Full **English (LTR) / Arabic (RTL)** bilingual switcher
-- Filterable **18-project gallery** with real video frames & Case Study lightbox modal
+- Filterable **17-project gallery** with real video frames & Case Study lightbox modal
 - Verified **5-star client testimonials**
 - Downloadable **CV (PDF)**
 - Responsive across desktop, tablet, and mobile
