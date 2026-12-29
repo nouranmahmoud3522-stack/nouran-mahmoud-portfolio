@@ -1,11 +1,11 @@
 # Nouran Mahmoud — Motion Designer, Video Editor & AI Video Creator
 
-Personal portfolio website showcasing **2D Motion Graphics**, **B2B Saudi & Gulf Campaigns** (*Da'am Al-Mashrou*, *GeoDrill KSA*), **Documentaries & Video Editing**, and **AI Video Storytelling** (*Google Flow / Veo*, *Higgsfield AI*, *Gemini*, *Claude*).
+Personal portfolio website showcasing **2D Motion Graphics**, **B2B Saudi & Gulf Campaigns** (*DAM Al-Mashru*, *GeoDrill KSA*), **Documentaries & Video Editing**, and **AI Video Storytelling** (*Google Flow / Veo*, *Higgsfield AI*, *Gemini*, *Claude*).
 
 ## Features
 - Cinema-editorial **Dark / Light** theme toggle
 - Full **English (LTR) / Arabic (RTL)** bilingual switcher
-- Filterable **17-project gallery** with real video frames & Case Study lightbox modal
+- Filterable **16-project gallery** with real video frames & Case Study lightbox modal
 - Verified **5-star client testimonials**
 - Downloadable **CV (PDF)**
 - Responsive across desktop, tablet, and mobile

@@ -21,7 +21,7 @@ const I18N = {
     svc3Desc: 'End-to-end AI narrative productions across 3D animated, anime, and cinematic styles — scripting, prompt direction, consistency, and final cut.',
     expKicker: 'Background', expTitle: 'Experience & Education',
     exp1Role: 'Motion Designer & Video Editor', exp1Date: '6 Months',
-    exp1Org: "Da'am Al-Mashrou (Project Support) · Saudi Arabia (Remote)",
+    exp1Org: "DAM Al-Mashru · Saudi Arabia (Remote)",
     exp1Desc: 'Produced the 1:52 corporate brand film overlooking Riyadh and multi-video B2B campaigns for GeoDrill KSA — blending drone & site footage with 3D wireframe overlays, soil cross-sections, cyan land-plot tracking, and turnkey real-estate ads.',
     exp2Role: 'Motion Designer, Video Editor & AI Creator', exp2Date: 'Jan 2024 – Present',
     exp2Org: 'Freelance · Egypt, Saudi Arabia & UAE (Remote)',
@@ -66,8 +66,8 @@ const I18N = {
     svc3Title: 'فيديوهات وقصص بالـ AI',
     svc3Desc: 'إنتاج قصص وإعلانات كاملة بالذكاء الاصطناعي بستايلات 3D وأنيمي وسينمائي — من السكربت والبرومبت حتى المونتاج النهائي.',
     expKicker: 'المسيرة المهنية', expTitle: 'الخبرات والتعليم',
-    exp1Role: 'مصممة موشن ومونتيرة فيديو', exp1Date: '6 شهور',
-    exp1Org: 'شركة دعم المشروع · السعودية (عن بُعد)',
+    exp1Role: 'مصممة موشن ومونتيرة فيديو', exp1Date: 'مايو 2026 – أكتوبر 2026 · دوام كامل',
+    exp1Org: 'شركة DAM Al-Mashru · السعودية (عن بُعد)',
     exp1Desc: 'تنفيذ الفيلم التعريفي (1:52) لشركة دعم المشروع وحملات B2B لشركة GeoDrill KSA — دمج لقطات المواقع والدرون مع جرافيك 3D Wireframe، مقطع عرضي للتربة، تتبع قطع الأراضي بالرياض، وإعلانات عقارية.',
     exp2Role: 'مصممة موشن ومونتيرة وصانعة AI', exp2Date: 'يناير 2024 – الآن',
     exp2Org: 'العمل الحر · مصر والسعودية والإمارات (عن بُعد)',
@@ -100,15 +100,15 @@ const PROJECTS = [
     thumb: 'national_day.jpg', dur: '0:45', format: '9:16', cats: ['gulf', 'editing', 'motion'],
     url: 'https://drive.google.com/file/d/1ihiEG9t3Z84rklCI9OJofd538msyVW3y/view?usp=drive_link',
     tools: ['After Effects', 'Premiere Pro'],
-    en: { title: 'Saudi National Day — Cinematic Typography', cat: 'Campaign Reel', client: 'Saudi National Day', desc: 'Emotional patriotic edit uniting Saudi flag footage, Riyadh sunset skyline, and bold golden Arabic kinetic typography.' },
-    ar: { title: 'اليوم الوطني السعودي — تايبوجرافي سينمائي', cat: 'حملة مناسبة', client: 'اليوم الوطني السعودي', desc: 'مونتاج وطني مؤثر يجمع علم السعودية وسكايلين الرياض عند الغروب مع تايبوجرافي عربي ذهبي.' }
+    en: { title: 'Saudi National Day — Cinematic Typography', cat: 'Campaign Reel', client: 'DAM Al-Mashru · KSA', desc: 'Emotional patriotic edit uniting Saudi flag footage, Riyadh sunset skyline, and bold golden Arabic kinetic typography.' },
+    ar: { title: 'اليوم الوطني السعودي — تايبوجرافي سينمائي', cat: 'حملة مناسبة', client: 'DAM Al-Mashru · السعودية', desc: 'مونتاج وطني مؤثر يجمع علم السعودية وسكايلين الرياض عند الغروب مع تايبوجرافي عربي ذهبي.' }
   },
   {
     thumb: 'price_quality.jpg', dur: '0:19', format: '9:16', cats: ['gulf', 'motion', 'editing'],
-    url: 'https://drive.google.com/file/d/1qMYS5Dn690fotqUhTWWsKW7MXOS6SE9j/view?usp=drive_link',
+    url: 'https://www.youtube.com/shorts/nm9NjkY94Rk',
     tools: ['After Effects', 'Premiere Pro'],
-    en: { title: 'Cheapest Price ≠ Best Quality', cat: 'Kinetic Reel', client: 'Construction Marketing', desc: 'Fast-paced 19-second social hook combining raw construction crane footage with punchy hand-drawn underlines and kinetic text.' },
-    ar: { title: 'أرخص سعر ≠ أفضل جودة', cat: 'تايبوجرافي سريع', client: 'تسويق مقاولات وإنشاءات', desc: 'فيديو سريع (19 ثانية) بـ Hook قوي فوق تصوير موقع بناء حقيقي مع خطوط يدوية متفاعلة.' }
+    en: { title: 'Cheapest Price ≠ Best Quality', cat: 'Kinetic Reel', client: 'GeoDrill KSA · DAM Al-Mashru', desc: 'Fast-paced 19-second social hook combining construction crane footage with torn-paper hidden-cost cards and kinetic text.' },
+    ar: { title: 'أرخص سعر ≠ أفضل جودة', cat: 'تايبوجرافي سريع', client: 'GeoDrill KSA · DAM Al-Mashru', desc: 'فيديو سريع (19 ثانية) بـ Hook قوي فوق تصوير موقع بناء حقيقي مع كروت ورق ممزق وتايبوجرافي حركي.' }
   },
   {
     thumb: 'geodrill_drone.jpg', dur: '1:08', format: '9:16', cats: ['gulf', 'editing'],
@@ -119,7 +119,7 @@ const PROJECTS = [
   },
   {
     thumb: 'showreel.jpg', dur: '0:29', format: '9:16', cats: ['reel', 'motion', 'editing'],
-    url: 'https://drive.google.com/file/d/1n5cAppWIEFEvVKPFVxuVg-mmc22dApNL/view?usp=drive_link',
+    url: 'https://www.youtube.com/shorts/W1g7qqnieYc',
     tools: ['After Effects', 'Premiere Pro', 'Illustrator'],
     en: { title: '2026 Vertical Showreel', cat: 'Showreel', client: 'Self-Directed Reel', desc: 'High-energy 29-second vertical showreel featuring bold neon kinetic typography ("I LOVE CREATING.") and beat-synced cuts highlighting motion design and editing craft.' },
     ar: { title: 'Showreel رأسي 2026', cat: 'Showreel', client: 'عرض أعمال شخصي', desc: 'شورييل سريع ومليان طاقة بستايل Neon وتايبوجرافي حركي ("I LOVE CREATING.") ومونتاج متناغم مع الإيقاع.' }
@@ -128,22 +128,29 @@ const PROJECTS = [
     thumb: 'daam_film.jpg', dur: '1:52', format: '9:16', cats: ['gulf', 'editing', 'ai'],
     url: 'https://drive.google.com/file/d/15Y11VTFenD8L12JAS6X5EZBlqhBWpWSs/view?usp=drive_link',
     tools: ['Premiere Pro', 'After Effects', 'Google Flow', 'Higgsfield AI'],
-    en: { title: "Da'am Al-Mashrou — Corporate Brand Film", cat: 'Corporate Film', client: "Da'am Al-Mashrou (KSA)", desc: 'Executive 1:52 brand storytelling film overlooking the Riyadh Kingdom Tower skyline at sunset, combining moody corporate visuals, pacing, and crisp Arabic captions.' },
-    ar: { title: 'الفيلم التعريفي — شركة دعم المشروع', cat: 'فيلم مؤسسي', client: 'دعم المشروع (السعودية)', desc: 'فيلم مؤسسي فاخر مدته 1:52 يطل على سكايلين الرياض وبرج المملكة وقت الغروب مع سرد بصري سينمائي وترجمة عربية.' }
+    en: { title: 'DAM Al-Mashru — Corporate Brand Film', cat: 'Corporate Film', client: 'DAM Al-Mashru (KSA)', desc: 'Executive 1:52 brand storytelling film overlooking the Riyadh Kingdom Tower skyline at sunset, combining moody corporate visuals, pacing, and crisp Arabic captions.' },
+    ar: { title: 'الفيلم التعريفي — شركة DAM Al-Mashru', cat: 'فيلم مؤسسي', client: 'DAM Al-Mashru (السعودية)', desc: 'فيلم مؤسسي فاخر مدته 1:52 يطل على سكايلين الرياض وبرج المملكة وقت الغروب مع سرد بصري سينمائي وترجمة عربية.' }
   },
   {
     thumb: 'geodrill_3d.jpg', dur: '0:46', format: '9:16', cats: ['gulf', 'motion', 'editing'],
     url: 'https://drive.google.com/file/d/1zzJATXLDPHesM6ooyHMBsKLUdzQ0tpnC/view?usp=drive_link',
     tools: ['After Effects', 'Premiere Pro', 'Photoshop'],
-    en: { title: 'GeoDrill KSA — 3D Wireframe Excavation', cat: 'B2B Campaign', client: "GeoDrill KSA · Da'am Al-Mashrou", desc: 'Tracked 3D wireframe building overlay seamlessly integrated into a real excavation pit, visualizing structural engineering foundations for Saudi decision-makers.' },
-    ar: { title: 'GeoDrill KSA — جرافيك 3D لاستقرار المنشآت', cat: 'حملة B2B', client: 'GeoDrill KSA · دعم المشروع', desc: 'دمج مجسم مبنى 3D Wireframe داخل موقع حفر حقيقي لتوضيح أهمية استقرار المنشآت بأسلوب هندسي مبهر.' }
+    en: { title: 'GeoDrill KSA — 3D Wireframe Excavation', cat: 'B2B Campaign', client: 'GeoDrill KSA · DAM Al-Mashru', desc: 'Tracked 3D wireframe building overlay seamlessly integrated into a real excavation pit, visualizing structural engineering foundations for Saudi decision-makers.' },
+    ar: { title: 'GeoDrill KSA — جرافيك 3D لاستقرار المنشآت', cat: 'حملة B2B', client: 'GeoDrill KSA · DAM Al-Mashru', desc: 'دمج مجسم مبنى 3D Wireframe داخل موقع حفر حقيقي لتوضيح أهمية استقرار المنشآت بأسلوب هندسي مبهر.' }
   },
   {
     thumb: 'geodrill_soil.jpg', dur: '0:50', format: '9:16', cats: ['gulf', 'motion'],
     url: 'https://drive.google.com/file/d/1yf4IAzqZ1jgynPaexAZn-LORZ9oGDQoi/view?usp=drive_link',
     tools: ['After Effects', 'Photoshop', 'Premiere Pro'],
-    en: { title: 'GeoDrill KSA — Underground Soil Investigation', cat: 'B2B Explainer', client: "GeoDrill KSA · Da'am Al-Mashrou", desc: 'Visualizing what lies beneath the surface before excavation using custom glowing geological cross-section graphics composited onto real construction footage.' },
-    ar: { title: 'GeoDrill KSA — ما تحت السطح قبل الحفر', cat: 'توضيحي B2B', client: 'GeoDrill KSA · دعم المشروع', desc: 'تصميم مقطع عرضي توضيحي للتربة تحت الأرض مدمج مع لقطات موقع بناء حقيقي.' }
+    en: { title: 'GeoDrill KSA — Underground Soil Investigation', cat: 'B2B Explainer', client: 'GeoDrill KSA · DAM Al-Mashru', desc: 'Visualizing what lies beneath the surface before excavation using custom glowing geological cross-section graphics composited onto real construction footage.' },
+    ar: { title: 'GeoDrill KSA — ما تحت السطح قبل الحفر', cat: 'توضيحي B2B', client: 'GeoDrill KSA · DAM Al-Mashru', desc: 'تصميم مقطع عرضي توضيحي للتربة تحت الأرض مدمج مع لقطات موقع بناء حقيقي.' }
+  },
+  {
+    thumb: 'before_after.jpg', dur: '0:48', format: '9:16', cats: ['gulf', 'editing'],
+    url: 'https://www.youtube.com/shorts/3UFnPNxfBas',
+    tools: ['Premiere Pro', 'After Effects'],
+    en: { title: 'Commercial Finishing — Before & After Reel', cat: 'Before & After', client: 'DAM Al-Mashru (KSA)', desc: 'Dynamic live-action transformation from a raw commercial construction shell to sleek finished interiors, complete with branded end card.' },
+    ar: { title: 'قبل وبعد تشطيب مشروع تجاري بالرياض', cat: 'قبل وبعد', client: 'DAM Al-Mashru (السعودية)', desc: 'مونتاج تحوّل كامل من مساحة تحت الإنشاء لمشروع تجاري متشطب بالكامل مع هوية بصرية وختام احترافي.' }
   },
   {
     thumb: 'land_track.jpg', dur: '0:26', format: '9:16', cats: ['gulf', 'editing', 'motion'],
@@ -153,18 +160,18 @@ const PROJECTS = [
     ar: { title: 'إعلان عقاري — تتبع قطعة أرض بالرياض', cat: 'إعلان عقاري', client: 'حملة عقارية سعودية', desc: 'لقطة جوية بتتبع حركي (Motion Tracking) لإطار الأرض باللون السيان أمام سكايلين الرياض.' }
   },
   {
-    thumb: 'villa_ad.jpg', dur: '0:22', format: '9:16', cats: ['gulf', 'motion'],
-    url: 'https://drive.google.com/file/d/1oKZrDK89C0VZr1LfFhIGp3wb9cdg3elK/view?usp=drive_link',
-    tools: ['After Effects', 'Illustrator', 'Photoshop'],
-    en: { title: 'Turnkey Modern Villa Promo', cat: 'Motion Ad', client: 'Contracting & Finishing', desc: 'Clean architectural illustration and warm editorial typography designed for high-converting Saudi real-estate and turnkey construction social ads.' },
-    ar: { title: 'إعلان تشطيب وتسليم على المفتاح', cat: 'إعلان موشن', client: 'قطاع المقاولات (السعودية)', desc: 'تصميم معماري هادي وألوان متناسقة وتايبوجرافي عربي أنيق مثالي لإعلانات السوشيال ميديا.' }
-  },
-  {
     thumb: 'cat_syndrome.jpg', dur: '0:22', format: '9:16', cats: ['motion', 'gulf'],
     url: 'https://www.youtube.com/shorts/itaTos5efo0',
     tools: ['After Effects', 'Photoshop', 'Premiere Pro'],
     en: { title: 'Cat Syndrome — Novel Launch Promo', cat: 'Book Promo', client: 'Author Eman Al-Thumairi', desc: 'Moody, cinematic vertical promo for the novel Cat Syndrome — warm bookstore lighting, subtle depth motion, and refined book reveal. Highest-viewed short on channel.' },
     ar: { title: 'برومو رواية متلازمة قط — إيمان الثميري', cat: 'إعلان كتاب', client: 'الكاتبة إيمان الثميري', desc: 'إعلان رأسي سينمائي بأجواء مكتبة دافئة وإضاءة عميقة — أعلى فيديو مشاهدة على قناة يوتيوب.' }
+  },
+  {
+    thumb: 'rzq_media.jpg', dur: '0:28', format: '9:16', cats: ['motion', 'gulf'],
+    url: 'https://www.youtube.com/shorts/R1DC3JRF34g',
+    tools: ['After Effects', 'Illustrator', 'Photoshop'],
+    en: { title: 'Rzq Media — 2D Motion Ad Promo', cat: 'Motion Ad', client: 'Rzq Media', desc: 'Vibrant vertical 2D motion promo built for social ads with crisp iconography, energetic transitions, and strong brand polish.' },
+    ar: { title: 'رزق ميديا — فيديو موشن جرافيك إعلاني', cat: 'إعلان موشن', client: 'رزق ميديا', desc: 'إعلان موشن 2D حيوي للسوشيال ميديا بأيقونات نظيفة وانتقالات سريعة — ثاني أعلى مشاهدة على القناة.' }
   },
   {
     thumb: 'ai_3d_family.jpg', dur: '1:06', format: '9:16', cats: ['ai', 'editing'],
@@ -200,20 +207,6 @@ const PROJECTS = [
     tools: ['Photoshop', 'After Effects'],
     en: { title: 'The Military Arsenal — Editorial Collage', cat: 'Collage Motion', client: 'Documentary / Editorial', desc: 'Textured paper-cut and photo-manipulation collage animation inspired by modern geopolitical documentary filmmaking.' },
     ar: { title: 'الترسانة العسكرية — ستايل كولاج وثائقي', cat: 'موشن كولاج', client: 'محتوى وثائقي', desc: 'موشن بستايل الكولاج آرت والدمج على فوتوشوب والتحريك بأفتر إفكتس.' }
-  },
-  {
-    thumb: 'fawzia_comic.jpg', dur: 'Series', format: '9:16', cats: ['ai', 'motion'],
-    url: 'https://drive.google.com/file/d/1a0TZiU7on9eZDbcaT8ilNxv6psPFqfhB/view?usp=drive_link',
-    tools: ['Google Flow', 'Higgsfield AI', 'Claude', 'After Effects'],
-    en: { title: 'Mahmoud & Fawzia — Illustrated AI Series', cat: 'AI Comedy', client: 'Original Creative Series', desc: 'Playful character-driven storytelling series blending witty Arabic voiceover, custom comic art, and AI-assisted production.' },
-    ar: { title: 'محمود وفوزية — سلسلة كوميك بالـ AI', cat: 'قصة كوميدية AI', client: 'سلسلة إبداعية أصلية', desc: 'فكرة مبتكرة تجمع الشخصيات الكرتونية والفويس أوفر العربي الساخر مع الذكاء الاصطناعي.' }
-  },
-  {
-    thumb: 'ae_bts.jpg', dur: '0:16', format: '9:16', cats: ['reel', 'motion'],
-    url: 'https://drive.google.com/file/d/11qXPWLQYkF-lkCbC5JSHD2uWKHSuPZuQ/view?usp=drive_link',
-    tools: ['After Effects', 'Illustrator', 'CapCut'],
-    en: { title: 'Behind the Scenes — After Effects Workflow', cat: 'Process Reel', client: 'Creative Breakdown', desc: 'Cozy behind-the-scenes look inside After Effects animating a custom 2D delivery rider on a scooter with layered timeline choreography.' },
-    ar: { title: 'كواليس العمل داخل After Effects', cat: 'كواليس', client: 'محتوى تعريفي بالعمل', desc: 'نظرة سريعة من داخل تايم لاين After Effects أثناء تحريك مشهد توصيل دليفري 2D.' }
   }
 ];
 
