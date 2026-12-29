@@ -97,6 +97,27 @@ const I18N = {
 
 const PROJECTS = [
   {
+    thumb: 'national_day.jpg', dur: '0:45', format: '9:16', cats: ['gulf', 'editing', 'motion'],
+    url: 'https://drive.google.com/file/d/1ihiEG9t3Z84rklCI9OJofd538msyVW3y/view?usp=drive_link',
+    tools: ['After Effects', 'Premiere Pro'],
+    en: { title: 'Saudi National Day — Cinematic Typography', cat: 'Campaign Reel', client: 'Saudi National Day', desc: 'Emotional patriotic edit uniting Saudi flag footage, Riyadh sunset skyline, and bold golden Arabic kinetic typography.' },
+    ar: { title: 'اليوم الوطني السعودي — تايبوجرافي سينمائي', cat: 'حملة مناسبة', client: 'اليوم الوطني السعودي', desc: 'مونتاج وطني مؤثر يجمع علم السعودية وسكايلين الرياض عند الغروب مع تايبوجرافي عربي ذهبي.' }
+  },
+  {
+    thumb: 'price_quality.jpg', dur: '0:19', format: '9:16', cats: ['gulf', 'motion', 'editing'],
+    url: 'https://drive.google.com/file/d/1qMYS5Dn690fotqUhTWWsKW7MXOS6SE9j/view?usp=drive_link',
+    tools: ['After Effects', 'Premiere Pro'],
+    en: { title: 'Cheapest Price ≠ Best Quality', cat: 'Kinetic Reel', client: 'Construction Marketing', desc: 'Fast-paced 19-second social hook combining raw construction crane footage with punchy hand-drawn underlines and kinetic text.' },
+    ar: { title: 'أرخص سعر ≠ أفضل جودة', cat: 'تايبوجرافي سريع', client: 'تسويق مقاولات وإنشاءات', desc: 'فيديو سريع (19 ثانية) بـ Hook قوي فوق تصوير موقع بناء حقيقي مع خطوط يدوية متفاعلة.' }
+  },
+  {
+    thumb: 'geodrill_drone.jpg', dur: '1:08', format: '9:16', cats: ['gulf', 'editing'],
+    url: 'https://drive.google.com/file/d/1L7RB1sHFBAFoetSGRnyzpeW3mvxpU7hY/view?usp=drive_link',
+    tools: ['Premiere Pro', 'After Effects'],
+    en: { title: 'GeoDrill KSA — Sunrise Site Drone Edit', cat: 'Corporate Edit', client: 'GeoDrill KSA', desc: 'Cinematic aerial drone compilation over a large-scale engineering site at sunrise, paced with clean branded title treatments.' },
+    ar: { title: 'GeoDrill KSA — مونتاج درون وقت الشروق', cat: 'مونتاج شركات', client: 'GeoDrill KSA', desc: 'مونتاج سينمائي للقطات درون فوق مشروع هندسي كبير وقت الشروق مع هوية وعناوين GeoDrill.' }
+  },
+  {
     thumb: 'showreel.jpg', dur: '0:29', format: '9:16', cats: ['reel', 'motion', 'editing'],
     url: 'https://drive.google.com/file/d/1n5cAppWIEFEvVKPFVxuVg-mmc22dApNL/view?usp=drive_link',
     tools: ['After Effects', 'Premiere Pro', 'Illustrator'],
@@ -158,27 +179,6 @@ const PROJECTS = [
     tools: ['Google Flow (Veo)', 'Higgsfield AI', 'Gemini', 'CapCut'],
     en: { title: 'POV: Anime Kitchen — Stylized AI Reel', cat: 'AI Storytelling', client: 'Original AI Production', desc: 'Vibrant stylized anime cooking short (Tteokbokki) showcasing aesthetic prompt direction, warm culinary mood, and snappy vertical pacing.' },
     ar: { title: 'POV: مطبخ أنيمي — ريل بالـ AI', cat: 'فيديو AI', client: 'إنتاج شخصي بالـ AI', desc: 'فيديو أنيمي دافئ وحيوي لتحضير التوكبوكي يُظهر تنوع أساليب الإخراج بالذكاء الاصطناعي.' }
-  },
-  {
-    thumb: 'national_day.jpg', dur: '0:45', format: '9:16', cats: ['gulf', 'editing', 'motion'],
-    url: 'https://drive.google.com/file/d/1ihiEG9t3Z84rklCI9OJofd538msyVW3y/view?usp=drive_link',
-    tools: ['After Effects', 'Premiere Pro'],
-    en: { title: 'Saudi National Day — Cinematic Typography', cat: 'Campaign Reel', client: 'Saudi National Day', desc: 'Emotional patriotic edit uniting Saudi flag footage, Riyadh sunset skyline, and bold golden Arabic kinetic typography.' },
-    ar: { title: 'اليوم الوطني السعودي — تايبوجرافي سينمائي', cat: 'حملة مناسبة', client: 'اليوم الوطني السعودي', desc: 'مونتاج وطني مؤثر يجمع علم السعودية وسكايلين الرياض عند الغروب مع تايبوجرافي عربي ذهبي.' }
-  },
-  {
-    thumb: 'price_quality.jpg', dur: '0:19', format: '9:16', cats: ['gulf', 'motion', 'editing'],
-    url: 'https://drive.google.com/file/d/1qMYS5Dn690fotqUhTWWsKW7MXOS6SE9j/view?usp=drive_link',
-    tools: ['After Effects', 'Premiere Pro'],
-    en: { title: 'Cheapest Price ≠ Best Quality', cat: 'Kinetic Reel', client: 'Construction Marketing', desc: 'Fast-paced 19-second social hook combining raw construction crane footage with punchy hand-drawn underlines and kinetic text.' },
-    ar: { title: 'أرخص سعر ≠ أفضل جودة', cat: 'تايبوجرافي سريع', client: 'تسويق مقاولات وإنشاءات', desc: 'فيديو سريع (19 ثانية) بـ Hook قوي فوق تصوير موقع بناء حقيقي مع خطوط يدوية متفاعلة.' }
-  },
-  {
-    thumb: 'geodrill_drone.jpg', dur: '1:08', format: '9:16', cats: ['gulf', 'editing'],
-    url: 'https://drive.google.com/file/d/1L7RB1sHFBAFoetSGRnyzpeW3mvxpU7hY/view?usp=drive_link',
-    tools: ['Premiere Pro', 'After Effects'],
-    en: { title: 'GeoDrill KSA — Sunrise Site Drone Edit', cat: 'Corporate Edit', client: 'GeoDrill KSA', desc: 'Cinematic aerial drone compilation over a large-scale engineering site at sunrise, paced with clean branded title treatments.' },
-    ar: { title: 'GeoDrill KSA — مونتاج درون وقت الشروق', cat: 'مونتاج شركات', client: 'GeoDrill KSA', desc: 'مونتاج سينمائي للقطات درون فوق مشروع هندسي كبير وقت الشروق مع هوية وعناوين GeoDrill.' }
   },
   {
     thumb: 'mohkam.jpg', dur: '0:58', format: '16:9', cats: ['motion', 'gulf'],
