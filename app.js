@@ -68,7 +68,7 @@ const I18N = {
     expKicker: 'المسيرة المهنية', expTitle: 'الخبرات والتعليم',
     exp1Role: 'مصممة موشن ومونتيرة فيديو', exp1Date: 'مايو 2026 – أكتوبر 2026 · دوام كامل',
     exp1Org: 'شركة DAM Al-Mashru · السعودية (عن بُعد)',
-    exp1Desc: 'تنفيذ الفيلم التعريفي (1:52) لشركة دعم المشروع وحملات B2B لشركة GeoDrill KSA — دمج لقطات المواقع والدرون مع جرافيك 3D Wireframe، مقطع عرضي للتربة، تتبع قطع الأراضي بالرياض، وإعلانات عقارية.',
+    exp1Desc: 'تنفيذ الفيلم التعريفي (1:52) لشركة DAM Al-Mashru وحملات B2B لشركة GeoDrill KSA — دمج لقطات المواقع والدرون مع جرافيك 3D Wireframe، مقطع عرضي للتربة، تتبع قطع الأراضي بالرياض، وإعلانات عقارية.',
     exp2Role: 'مصممة موشن ومونتيرة وصانعة AI', exp2Date: 'يناير 2024 – الآن',
     exp2Org: 'العمل الحر · مصر والسعودية والإمارات (عن بُعد)',
     exp2Desc: 'تسليم أكثر من 25 مشروعاً في مجالات التقنية، النشر، الطب، العقارات، الاتصالات، والتشطيبات. إكمال 10 عقود بنسبة التزام 100% و8 تقييمات 5 نجوم (تواصل 4.9/5 · جودة 4.7/5).',
@@ -86,7 +86,7 @@ const I18N = {
     projectsSuffix: 'مشروع',
     filters: [
       { id: 'all', label: 'الكل' },
-      { id: 'reel', label: 'Showreel وكواليس' },
+      { id: 'reel', label: 'Showreel' },
       { id: 'gulf', label: 'السعودية والخليج' },
       { id: 'motion', label: 'موشن جرافيك' },
       { id: 'editing', label: 'مونتاج فيديو' },
@@ -365,7 +365,8 @@ function openShowreel() {
   activeFilter = 'all';
   renderFilters();
   renderProjects();
-  openModal(0);
+  const idx = PROJECTS.findIndex(p => p.thumb === 'showreel.jpg');
+  openModal(idx >= 0 ? idx : 0);
 }
 document.getElementById('heroReelBtn').addEventListener('click', openShowreel);
 document.getElementById('heroPosterBtn').addEventListener('click', openShowreel);
